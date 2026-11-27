@@ -1,2 +1,2 @@
 Calculator Project
-Version: Developer Edition
+Version: Developer + Feature Edition
